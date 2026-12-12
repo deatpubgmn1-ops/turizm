@@ -1,0 +1,6 @@
+{
+  "name": "TRAVELGO",
+  "description": "TRAVELGO — O'zbekiston va dunyoning eng sara sayohat yo'nalishlari, mehmonxonalar va turlarini kashf etish hamda demo bron qilish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
